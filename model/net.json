@@ -10,8 +10,8 @@
         "turn:turn.cloudflare.com:3478?transport=tcp",
         "turns:turn.cloudflare.com:5349?transport=tcp"
       ],
-      "username": "g0100cbee241e69bb828e956e08d82b18d07311fe4608d371ea58f8581a69d07",
-      "credential": "911fbe9933a4b07c3d9db83df7b04b5106394075fba37ee7a88e11f6a2459ede"
+      "username": "g050f5994e40b3f80d062af1befe500ae550756be66a66cf18b7854d91a2a205",
+      "credential": "13fe8ab521812c634cc92e68ab25314dade1d68e9eb8ce3e9065951195dcd5a5"
     }
   ]
 }
