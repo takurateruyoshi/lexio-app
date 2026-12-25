@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-10-11T21:54:42.997Z",
-    "kind": "evolve",
-    "champion": "champion",
-    "arena": {
-      "champion": 1.1,
-      "selfplay": -1.287,
-      "human": -0.18
-    },
-    "arenaGames": 300,
-    "imitPoints": 424,
-    "imitOn": true,
-    "imitRate": 0.625,
-    "records": 96,
-    "gens": {
-      "selfplay": 4,
-      "human": 3
-    },
-    "gamesPlayed": 1308
-  },
-  {
     "at": "2026-10-12T04:56:17.331Z",
     "kind": "evolve",
     "champion": "human",
@@ -3998,5 +3978,25 @@
       "human": 3
     },
     "gamesPlayed": 1308
+  },
+  {
+    "at": "2026-12-25T22:49:59.220Z",
+    "kind": "evolve",
+    "champion": "human",
+    "arena": {
+      "champion": 0.328,
+      "selfplay": -1.287,
+      "human": 0.85
+    },
+    "arenaGames": 300,
+    "imitPoints": 573,
+    "imitOn": true,
+    "imitRate": 0.637,
+    "records": 124,
+    "gens": {
+      "selfplay": 5,
+      "human": 4
+    },
+    "gamesPlayed": 1596
   }
 ]
